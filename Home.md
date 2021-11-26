@@ -1,0 +1,1 @@
+- Oh My Bash Theme: powerline-plain
